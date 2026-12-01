@@ -1,0 +1,5 @@
+mkdir Tags
+for %f in (*.7z) do (
+mkdir "Tags\%~nf" 2>nul 
+"C:\Program Files\7-Zip\7z.exe" e "%f" Tags.xml -r -o"Tags\%~nf" -y 
+)
